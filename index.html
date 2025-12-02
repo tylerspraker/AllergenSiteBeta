@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Restaurant Allergen Guide</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">
+      <span class="brand-mark">T</span>
+      <div class="brand-text">
+        <h1>Allergen Guide</h1>
+        <p>Tap an allergen to see what you can and can’t have.</p>
+      </div>
+    </div>
+  </header>
+
+  <main class="page">
+    <section class="allergen-picker">
+      <h2>Select an allergen</h2>
+      <div id="allergen-buttons" class="allergen-buttons"></div>
+      <p class="hint">
+        Tap a button above to highlight menu items that <strong>contain</strong> that allergen and
+        the ones that <strong>do not contain</strong> it.
+      </p>
+    </section>
+
+    <section class="results">
+      <h2 class="results-title">
+        Showing results for:
+        <span id="selected-allergen" class="chip chip-ghost">None selected</span>
+      </h2>
+
+      <div class="results-grid">
+        <article class="card card-contains">
+          <header class="card-header">
+            <h3>Contains allergen</h3>
+            <span id="contains-count" class="chip chip-count">0 items</span>
+          </header>
+          <div id="contains-list" class="card-body">
+            <p class="placeholder">Choose an allergen to see items that contain it.</p>
+          </div>
+        </article>
+
+        <article class="card card-free">
+          <header class="card-header">
+            <h3>Does NOT contain allergen</h3>
+            <span id="free-count" class="chip chip-count">0 items</span>
+          </header>
+          <div id="free-list" class="card-body">
+            <p class="placeholder">Choose an allergen to see safe options.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <p>Always inform your server of severe allergies. Cross-contamination is still possible.</p>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

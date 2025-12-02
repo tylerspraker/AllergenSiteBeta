@@ -1,0 +1,1 @@
+/* Full script.js content from previous message */
